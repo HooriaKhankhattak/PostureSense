@@ -1,0 +1,6 @@
+{
+  "name": "PostureSense — AI Posture & Ergonomics Monitor",
+  "description": "Real-time webcam posture and ergonomics monitor with MediaPipe Pose Landmarker, personalized baseline calibration, adaptive reminders, and local-only processing.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
